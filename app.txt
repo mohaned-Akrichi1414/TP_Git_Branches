@@ -1,3 +1,5 @@
-hello world
-Ajout de la fonctionnalité 1.
+<<<<<<< HEAD
 Ligne modifiée par B.
+=======
+Ligne modifiée par A.
+>>>>>>> main
